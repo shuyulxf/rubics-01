@@ -1,0 +1,28 @@
+{
+  "developer": "未提供",
+  "analysis_period": "Last 3 months",
+  "responsible_modules": [
+    {
+      "module": "src",
+      "summary": "负责前端应用的核心界面与样式实现，包括角色面板组件（CharacterSheet.jsx）、全局与页面样式（index.css、App.css），以及应用入口与启动逻辑（App.jsx、main.jsx）。",
+      "key_files": [
+        "src/components/CharacterSheet.jsx",
+        "src/index.css",
+        "src/App.css",
+        "src/App.jsx",
+        "src/main.jsx"
+      ]
+    },
+    {
+      "module": ".",
+      "summary": "负责项目的容器化与运行脚本配置，包含 Docker 镜像构建（Dockerfile）、构建与执行脚本（build_docker.sh、run_docker.sh），以及应用入口页面（index.html）。",
+      "key_files": [
+        "Dockerfile",
+        "run_docker.sh",
+        "build_docker.sh",
+        "index.html"
+      ]
+    }
+  ],
+  "generated_at": "2026-01-28 00:00:00"
+}
